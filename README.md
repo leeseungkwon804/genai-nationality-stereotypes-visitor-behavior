@@ -34,7 +34,7 @@ The same files are submitted with the manuscript as Supplementary File S1.
 | `data/search_on/` | The web search condition: belief answers of the four OpenAI models collected with the client's web search active (and the advice answers of that first round, which are not analyzed) |
 | `data/incomplete/`, `data/pilot/` | Answers that are not analyzed (see below) |
 | `results/` | Result files and analysis logs |
-| `tables/` | Tables 1 to 6 and Supplementary Tables S1 to S7 as CSV |
+| `manuscript_tables/` | Tables 1 to 6 and Supplementary Tables S1 to S7 as CSV |
 | `figures/` | Figures 1 to 5, 600 dpi |
 
 Each line of a `.jsonl` file is one request with the model, destination, origin, repetition, shuffle seed, item order and the parsed answer (`est`). Records from the OpenAI route also carry token counts and the tool events of the request (`tool_events`, `tool_log`); records collected for the search condition after the client default was noticed carry the number of searches, the sites returned and the first queries (`search_events`, `search_domains`, `search_queries`).
@@ -43,13 +43,13 @@ Each line of a `.jsonl` file is one request with the model, destination, origin,
 
 | File | Content |
 |---|---|
-| `tables/tableS1_components.csv` | All accuracy components for every model and destination |
-| `tables/tableS2_items.csv` | Item-level results for the pooled models released since September 2026 |
-| `tables/tableS3_advice.csv` | Advice experiment: shift, run-to-run variation, split-half correlation, correlations and coefficients |
-| `tables/tableS4_cross_exploratory.csv` | Exploratory regression of believed deviations on the survey deviations of both destinations |
-| `tables/tableS5_robustness_full.csv` | Every accuracy component for every robustness condition (Korea) |
-| `tables/tableS6_search.csv` | Web search condition: components with and without search, and search behavior in the logged requests |
-| `tables/tableS7_search_sites.csv` | Sites returned to the logged requests of the web search condition |
+| `manuscript_tables/tableS1_components.csv` | All accuracy components for every model and destination |
+| `manuscript_tables/tableS2_items.csv` | Item-level results for the pooled models released since September 2026 |
+| `manuscript_tables/tableS3_advice.csv` | Advice experiment: shift, run-to-run variation, split-half correlation, correlations and coefficients |
+| `manuscript_tables/tableS4_cross_exploratory.csv` | Exploratory regression of believed deviations on the survey deviations of both destinations |
+| `manuscript_tables/tableS5_robustness_full.csv` | Every accuracy component for every robustness condition (Korea) |
+| `manuscript_tables/tableS6_search.csv` | Web search condition: components with and without search, and search behavior in the logged requests |
+| `manuscript_tables/tableS7_search_sites.csv` | Sites returned to the logged requests of the web search condition |
 
 ## Survey records
 
@@ -62,10 +62,10 @@ Everything downstream of `data/truth_cells.csv` and `data/jp_truth_cells.csv` ru
 ## Reproducing the analysis
 
 ```bash
-mkdir -p out tables_v2 figs_v2
+mkdir -p out tables tables_v2 figs_v2
 python3 code/analyze.py                 # Korean robustness arms
 python3 code/analyze_advice.py
-python3 code/tables.py                  # tables/table4_robustness.csv, tables/tableS1_robustness_full.csv
+python3 code/tables.py                  # robustness tables, written to tables/
 python3 code/analyze_multi.py           # NBOOT=2000 by default
 python3 code/analyze_cross.py
 python3 code/analyze_cross_explore.py
@@ -74,9 +74,10 @@ python3 code/analyze_items_multi.py
 python3 code/analyze_searchon.py
 python3 code/tables_v2.py               # writes tables_v2/
 python3 code/figs_v2.py                 # writes figs_v2/
+python3 code/quoted_numbers.py          # writes out/numbers.json
 ```
 
-The scripts read `data/` and write to `out/`, `tables/`, `tables_v2/` and `figs_v2/` relative to the working directory; the copies in `results/`, `tables/` and `figures/` are the outputs used in the manuscript. Analysis used Python 3.12.2 with NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1 and Matplotlib 3.10.8. Bootstrap seeds are fixed in the scripts.
+The scripts read `data/` and write to `out/`, `tables/`, `tables_v2/` and `figs_v2/` relative to the working directory, and never to the folders that hold the outputs used in the manuscript: `results/`, `manuscript_tables/` and `figures/`. A run reproduces those outputs in `out/` (result files), `tables_v2/` (tables) and `figs_v2/` (figures); `tables/` receives intermediate tables. Analysis used Python 3.12.2 with NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1 and Matplotlib 3.10.8. Bootstrap seeds are fixed in the scripts.
 
 ## Repeating the data collection
 
