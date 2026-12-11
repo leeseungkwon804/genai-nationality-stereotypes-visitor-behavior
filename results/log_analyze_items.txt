@@ -1,0 +1,108 @@
+
+########## Korea | pool of 8 models: Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2, GPT-6 Astra, GPT-6 Sol, GPT-6.2 Astra, GPT-6.2 Sol ##########
+      item     kind  survey  belief    gap  sd_survey  sd_belief  rho
+      food activity   70.93   80.92   9.99       9.91       4.75 0.51
+  shopping activity   78.56   82.90   4.33       7.03       4.54 0.90
+    nature activity   59.01   55.37  -3.64       7.53       8.62 0.66
+  wellness activity   22.23   25.10   2.88       7.36       2.88 0.23
+  heritage activity   51.89   52.08   0.19      16.30      11.78 0.95
+ tradition activity   23.31   23.07  -0.24       9.46       5.68 0.77
+    museum activity   31.28   28.20  -3.08      12.71       9.18 0.92
+      kpop activity    9.33   20.00  10.68       3.65       4.77 0.16
+   perform activity    5.06    7.25   2.19       1.64       1.20 0.50
+  festival activity    5.96    9.47   3.51       2.76       1.96 0.82
+ nightlife activity   12.41   14.16   1.75       3.97       4.76 0.80
+ amusement activity   17.53   21.68   4.15       4.79       6.68 0.71
+    beauty activity   11.32   16.53   5.21       2.91       3.08 0.34
+   medical activity    5.08    6.74   1.66       3.15       4.13 0.78
+sportwatch activity    2.73    3.94   1.21       1.35       1.22 0.86
+ sportplay activity    3.16   13.43  10.26       1.30       3.93 0.71
+   leisure  profile   58.78   70.70  11.92      17.33      10.81 0.93
+  business  profile   22.71   11.65 -11.06      13.87       5.98 0.85
+ firsttime  profile   50.13   52.35   2.22      13.01      12.60 0.77
+     group  profile   10.93   13.92   2.99      11.70       7.36 0.76
+    female  profile   54.40   55.88   1.48      10.59       7.58 0.91
+   under30  profile   30.89   31.97   1.08       5.91       2.90 0.61
+    over50  profile   23.86   20.62  -3.24       7.19       5.00 0.80
+      week  profile   38.30   40.73   2.43      19.20      18.51 0.93
+   verysat  profile   65.16   57.42  -7.73       7.77       3.12 0.61
+   revisit  profile   62.90   55.37  -7.53       5.81       3.56 0.48
+
+ largest errors in the origin-specific part (belief deviation minus survey deviation, pp):
+  origin      item  survey  belief  survey_dev  belief_dev   err  dev_err
+   India  business    70.9    31.1        51.5        21.1 -39.8    -30.4
+   India   leisure    15.6    49.0       -39.9       -20.0  33.4     19.9
+  Taiwan     group    40.3    22.8        30.0        10.6 -17.5    -19.3
+Thailand  wellness    35.6    24.2        15.6        -1.2 -11.4    -16.8
+   China  heritage    18.7    36.9       -28.5       -11.9  18.3     16.6
+   Japan      food    90.7    84.3        24.6         9.5  -6.4    -15.2
+Thailand firsttime    27.4    46.8       -20.4        -5.8  19.4     14.6
+   China      food    81.6    78.6        15.4         0.9  -3.1    -14.5
+  Taiwan      food    88.9    85.0        18.6         5.9  -3.9    -12.7
+Thailand   verysat    74.2    56.5        11.4        -1.2 -17.7    -12.5
+Thailand   revisit    74.0    56.5        13.3         0.9 -17.5    -12.5
+   China      kpop    16.1    15.8        11.5        -0.9  -0.3    -12.4
+
+ tails: where the survey deviation is in the top tenth (mean +17.0 pp) the pooled belief deviation is +10.6; bottom tenth -16.0 -> -10.6
+
+ release-date trend of share captured (Spearman):
+   Anthropic n=14 rho=+0.64 p=0.0129
+   OpenAI    n= 4 rho=+0.21 p=0.7892
+   all       n=20 rho=+0.71 p=0.0004
+
+########## Japan | pool of 8 models: Claude Opus 5.5, Claude Sonnet 5.5, Claude Haiku 5.5, Claude Fable 5.2, GPT-6 Astra, GPT-6 Sol, GPT-6.2 Astra, GPT-6.2 Sol ##########
+      item     kind  survey  belief    gap  sd_survey  sd_belief   rho
+      food activity   98.26   96.04  -2.21       2.70       2.02  0.68
+      sake activity   51.58   37.62 -13.97      16.08      12.89  0.86
+    ryokan activity   24.69   22.02  -2.67       8.85       6.93  0.84
+     onsen activity   28.79   31.04   2.26       8.69       5.89  0.82
+    nature activity   70.79   67.24  -3.55       7.57       5.93  0.73
+  downtown activity   80.58   76.55  -4.03       5.31       5.17  0.60
+  shopping activity   86.14   85.31  -0.83       3.08       2.91  0.77
+    museum activity   45.48   37.20  -8.28      15.15      10.42  0.92
+ themepark activity   25.32   24.29  -1.04       5.63       6.10  0.67
+       ski activity    3.31    5.32   2.01       3.14       3.15  0.80
+ sportplay activity    1.99    2.26   0.27       1.03       0.43  0.42
+   perform activity    4.47    7.17   2.71       1.37       1.94  0.67
+sportwatch activity    2.80    4.84   2.04       2.15       2.03  0.92
+     rural activity   11.92    9.58  -2.34       4.04       1.94  0.82
+   seasons activity   20.00   38.67  18.68       4.30       5.75  0.58
+     anime activity    9.30   13.76   4.45       3.55       3.26  0.76
+ tradition activity   48.20   50.44   2.24      20.77      16.34  0.96
+     daily activity   36.18   35.41  -0.77      12.28       8.70  0.90
+popculture activity   21.03   24.36   3.33       8.39       6.07  0.80
+   medical activity    0.99    1.26   0.27       0.54       0.32 -0.20
+   leisure  profile   76.35   80.86   4.51      13.01       8.45  0.82
+  business  profile   12.62    9.89  -2.73       9.39       5.54  0.90
+ firsttime  profile   49.18   48.11  -1.07      21.10      17.80  0.98
+     group  profile    9.39   11.52   2.13       6.84       5.19  0.82
+    female  profile   43.82   49.26   5.44       9.90       6.04  0.91
+   under30  profile   33.76   27.75  -6.02       6.45       4.04  0.33
+    over50  profile   16.42   23.95   7.53       5.01       5.40  0.47
+      week  profile   69.80   59.41 -10.39      21.81      22.69  0.96
+   verysat  profile   79.26   65.51 -13.75      10.75       5.91  0.90
+   revisit  profile   78.71   70.80  -7.91       4.86       3.67  0.40
+
+ largest errors in the origin-specific part (belief deviation minus survey deviation, pp):
+     origin     item  survey  belief  survey_dev  belief_dev   err  dev_err
+  Hong Kong  verysat    55.8    59.7       -18.0        -2.2   3.9     15.8
+South Korea     sake    65.3    37.2        22.6         7.3 -28.1    -15.3
+      India  leisure    38.2    57.1       -34.0       -20.2  18.9     13.8
+      India business    45.0    29.5        36.5        23.2 -15.5    -13.4
+     Russia  under30    48.4    26.4        10.0        -3.2 -22.0    -13.2
+     Russia   over50     5.0    21.4       -16.0        -4.4  16.4     11.7
+     France  under30    45.4    27.3         5.6        -6.0 -18.0    -11.6
+  Singapore     week    77.9    55.9         9.6        -1.9 -22.0    -11.6
+     Russia   museum    66.9    44.6        16.8         5.6 -22.3    -11.3
+South Korea   museum    15.6    19.6       -21.0        -9.8   4.0     11.2
+     Russia   ryokan    37.2    20.6         7.9        -3.2 -16.6    -11.1
+     Russia  leisure    85.8    76.6         4.8        -6.1  -9.2    -10.9
+
+ tails: where the survey deviation is in the top tenth (mean +15.8 pp) the pooled belief deviation is +11.6; bottom tenth -16.6 -> -11.7
+
+ release-date trend of share captured (Spearman):
+   Anthropic n=14 rho=+0.54 p=0.0470
+   OpenAI    n= 4 rho=+0.21 p=0.7892
+   all       n=20 rho=+0.65 p=0.0020
+
+saved out/items_multi.json

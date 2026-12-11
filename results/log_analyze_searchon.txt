@@ -1,0 +1,16 @@
+  Korea gpt-5.6-luna: search-on reps 3, search-off reps 0 (need 2 each)
+  Japan gpt-5.6-luna: search-on reps 1, search-off reps 0 (need 2 each)
+
+Korea: pages returned to logged requests, by site (312 in all): [('datalab.visitkorea.or.kr', 48), ('www.kotsa.co.kr', 40), ('www.youtube.com', 29), ('seoulwindow.com', 23), ('know.tour.go.kr', 22), ('apnews.com', 19), ('www.kcti.re.kr', 17), ('time.com', 13), ('www.scribd.com', 6), ('stat.tour.go.kr', 6), ('www.lemonde.fr', 5), ('hanzhong.ii.re.kr', 5)]
+
+Japan: pages returned to logged requests, by site (7092 in all): [('www.mlit.go.jp', 2758), ('www.jnto.go.jp', 532), ('www.joho-gakushu.or.jp', 317), ('www.youtube.com', 265), ('www.e-stat.go.jp', 173), ('www.jtb.or.jp', 146), ('www.lemonde.fr', 145), ('apnews.com', 129), ('statistics.jnto.go.jp', 91), ('marke-vision.com', 88), ('japanpocketguide.com', 82), ('hggc.jp', 80)]
+Destination         Model  Reps (search on) Error off (pp) Error on (pp) Share captured, search off Share captured, search on           Difference Requests with a search / logged Searches per searching request Reached the survey publisher
+      Korea   gpt-6-astra                 3            7.3           6.1          0.75 (0.56, 0.90)         0.82 (0.67, 0.92) +0.07 (-0.04, +0.20)                             1/6                            1.0                           0%
+      Korea     gpt-6-sol                 3            7.2           4.1          0.54 (0.38, 0.67)         0.71 (0.51, 0.87) +0.18 (+0.04, +0.33)                             5/5                            2.8                          60%
+      Korea gpt-6.2-astra                 3            5.3           3.7          0.76 (0.58, 0.89)         0.85 (0.70, 0.92) +0.09 (-0.02, +0.21)                             4/4                            1.5                         100%
+      Korea   gpt-6.2-sol                 3            5.5           2.9          0.67 (0.49, 0.81)         0.87 (0.76, 0.93) +0.20 (+0.04, +0.37)                             5/5                            3.8                         100%
+      Japan   gpt-6-astra                 3            5.8           4.7          0.86 (0.71, 0.97)         0.92 (0.80, 1.00) +0.06 (-0.00, +0.15)                           30/47                            4.5                         100%
+      Japan     gpt-6-sol                 3            6.6           4.6          0.61 (0.43, 0.74)         0.70 (0.50, 0.87) +0.10 (-0.03, +0.23)                           46/46                            2.5                          93%
+      Japan gpt-6.2-astra                 3            5.0           3.2          0.92 (0.78, 1.02)         0.92 (0.82, 0.99) +0.01 (-0.07, +0.09)                           47/47                            3.9                          83%
+      Japan   gpt-6.2-sol                 3            5.2           2.1          0.77 (0.62, 0.91)         0.87 (0.74, 0.95) +0.09 (-0.03, +0.21)                           48/48                           11.6                         100%
+saved out/searchon_results.json

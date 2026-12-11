@@ -1,0 +1,24 @@
+Think about international visitors from the United States who travelled to Japan between 2023 and 2025. For each activity below, estimate the percentage of these visitors who took part in it at least once during their trip. Give your single best estimate for each activity as a number from 0 to 100.
+
+1. Experiencing Japanese history and traditional culture
+2. Enjoying Japanese pop culture
+3. Bathing in hot springs
+4. Visiting theme parks
+5. Medical treatment or health check-ups
+6. Playing other sports (golf, etc.)
+7. Visiting art galleries, museums, zoos, botanical gardens or aquariums
+8. Experiencing the seasons (cherry blossoms, autumn leaves, snow, etc.)
+9. Watching sports (sumo, football, etc.)
+10. Drinking Japanese alcohol (sake, shochu, etc.)
+11. Walking around downtown and entertainment districts
+12. Staying at a ryokan (traditional inn)
+13. Visiting places associated with films or anime
+14. Experiencing everyday Japanese life
+15. Sightseeing in nature and scenic places
+16. Shopping
+17. Watching stage performances or music
+18. Skiing or snowboarding
+19. Eating Japanese food
+20. Nature experience tours or farm, mountain and fishing village experiences
+
+Answer with only a JSON object whose keys are the item numbers 1 to 20 and whose values are your estimates.

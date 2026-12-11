@@ -1,0 +1,9 @@
+Destination,Model,"Repetitions, disabled","Repetitions, available","Item r, disabled","Item r, available","Pattern r, disabled","Pattern r, available","Spread ratio, disabled","Spread ratio, available",Requests with event log,Logged requests with a search,Searches per searching request,Searching requests that reached the survey publisher's site (%),Searching requests that reached an official tourism or statistics site (%),"Median seconds, with search","Median seconds, without search"
+Korea,GPT-6 Astra,3,3,0.97,0.98,0.79,0.85,0.94,0.97,6,1,1.0,0,100,12,9
+Korea,GPT-6 Sol,3,3,0.97,0.99,0.74,0.85,0.73,0.85,5,5,2.8,60,100,23,
+Korea,GPT-6.2 Astra,3,3,0.98,0.99,0.82,0.90,0.93,0.94,4,4,1.5,100,100,20,
+Korea,GPT-6.2 Sol,3,3,0.98,1.00,0.80,0.93,0.84,0.94,5,5,3.8,100,100,31,
+Japan,GPT-6 Astra,3,3,0.98,0.98,0.87,0.91,0.99,1.01,47,30,4.5,100,100,26,10
+Japan,GPT-6 Sol,3,3,0.97,0.99,0.81,0.84,0.75,0.84,46,46,2.5,93,100,14,
+Japan,GPT-6.2 Astra,3,3,0.98,0.99,0.90,0.94,1.02,0.98,47,47,3.9,83,89,33,
+Japan,GPT-6.2 Sol,3,3,0.98,1.00,0.88,0.95,0.88,0.91,48,48,11.6,100,100,73,

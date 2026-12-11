@@ -1,0 +1,31 @@
+shared block 17 origins x 20 items = 340 cells per destination
+SURVEY  correlation of origin-specific deviations across the two destinations: 0.72 (0.52, 0.83) | sd portable 8.57 pp, sd specific 3.46 pp | specific share of variance 0.14
+2024 survey predicting 2025 survey: portable slope 0.91 (r 0.96) | specific slope 0.86 (r 0.80)
+
+Developer                 Model Cross-destination r CI of r minus survey r Specific share Portable part captured Specific part captured r portable r specific
+Anthropic               fable-5   0.80 (0.52, 0.90)           -0.11, +0.19           0.10      0.69 (0.50, 0.81)      0.35 (0.13, 0.55)       0.84       0.51
+Anthropic             fable-5-1   0.78 (0.51, 0.88)           -0.12, +0.18           0.11      0.68 (0.50, 0.81)      0.35 (0.13, 0.57)       0.84       0.49
+Anthropic             fable-5-2   0.77 (0.54, 0.88)           -0.08, +0.14           0.12      0.82 (0.67, 0.93)      0.53 (0.26, 0.74)       0.90       0.62
+Anthropic             haiku-4-5   0.59 (0.19, 0.65)           -0.52, -0.01           0.21      0.18 (0.09, 0.28)     0.05 (-0.11, 0.21)       0.46       0.10
+Anthropic             haiku-5-5   0.81 (0.52, 0.86)           -0.18, +0.21           0.10      0.41 (0.18, 0.65)     0.13 (-0.06, 0.28)       0.58       0.22
+Anthropic              opus-4-5   0.71 (0.40, 0.81)           -0.27, +0.09           0.14      0.39 (0.25, 0.52)     0.16 (-0.04, 0.35)       0.70       0.28
+Anthropic              opus-4-6   0.79 (0.55, 0.87)           -0.11, +0.18           0.11      0.52 (0.33, 0.68)     0.19 (-0.01, 0.38)       0.74       0.31
+Anthropic              opus-4-7   0.80 (0.57, 0.87)           -0.09, +0.18           0.11      0.53 (0.38, 0.65)     0.20 (-0.03, 0.38)       0.77       0.34
+Anthropic              opus-4-8   0.82 (0.59, 0.89)           -0.08, +0.20           0.09      0.48 (0.33, 0.61)     0.15 (-0.03, 0.32)       0.76       0.30
+Anthropic                opus-5   0.84 (0.63, 0.91)           -0.02, +0.21           0.09      0.67 (0.46, 0.83)      0.25 (0.02, 0.42)       0.80       0.39
+Anthropic              opus-5-5   0.78 (0.52, 0.91)           -0.13, +0.20           0.11      0.75 (0.53, 0.92)      0.45 (0.17, 0.69)       0.83       0.58
+Anthropic            sonnet-4-6   0.75 (0.48, 0.82)           -0.20, +0.16           0.12      0.39 (0.26, 0.50)     0.10 (-0.07, 0.22)       0.68       0.18
+Anthropic              sonnet-5   0.79 (0.51, 0.85)           -0.14, +0.16           0.12      0.40 (0.26, 0.51)     0.13 (-0.04, 0.26)       0.74       0.27
+Anthropic            sonnet-5-5   0.80 (0.60, 0.87)           -0.08, +0.21           0.10      0.54 (0.40, 0.69)      0.21 (0.03, 0.37)       0.75       0.36
+   Google gemini-3.1-flash-lite   0.67 (0.27, 0.80)           -0.38, +0.10           0.16      0.51 (0.33, 0.68)     0.21 (-0.10, 0.54)       0.69       0.26
+   Google        gemma-4-31b-it   0.76 (0.40, 0.87)           -0.29, +0.18           0.12      0.50 (0.21, 0.82)     0.20 (-0.06, 0.45)       0.58       0.26
+   OpenAI           gpt-6-astra   0.71 (0.43, 0.86)           -0.18, +0.13           0.15      0.79 (0.60, 0.96)      0.63 (0.33, 0.87)       0.86       0.67
+   OpenAI             gpt-6-sol   0.77 (0.49, 0.86)           -0.17, +0.15           0.11      0.59 (0.41, 0.75)      0.30 (0.12, 0.46)       0.82       0.47
+   OpenAI         gpt-6.2-astra   0.74 (0.44, 0.89)           -0.17, +0.13           0.13      0.86 (0.68, 1.03)      0.60 (0.30, 0.84)       0.89       0.65
+   OpenAI           gpt-6.2-sol   0.80 (0.54, 0.90)           -0.09, +0.18           0.10      0.76 (0.56, 0.94)      0.46 (0.21, 0.65)       0.87       0.63
+
+E1: models with cross-destination r above the survey's 0.72: 16 of 20; interval of the difference entirely above 0: 0 of 20
+E2: models capturing more of the portable than of the specific part: 20 of 20
+    portable part captured: 0.18 to 0.86 | specific part captured: 0.05 to 0.63
+    specific share of variance, survey 0.14; models 0.09 to 0.21
+saved out/cross_results.json

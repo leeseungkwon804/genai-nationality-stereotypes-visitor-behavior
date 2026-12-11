@@ -1,0 +1,62 @@
+
+########## Korea: 20 origins x 26 items = 520 cells | sd of origin-specific deviations 9.03 pp ##########
+  benchmarks: previous year's survey slope 0.89 (r 0.92, error 3.0) | regional rule slope 0.49 (r 0.61, error 5.1) | same for all: error 6.5
+    Google    gemini-3-flash-preview       incomplete (0 full repetitions; 77% of cells missing)
+    Google    gemini-4-hydrogen            incomplete (0 full repetitions; 52% of cells missing)
+    Google    gemini-3.8-flash             incomplete (0 full repetitions; 84% of cells missing)
+
+########## Japan: 20 origins x 30 items = 600 cells | sd of origin-specific deviations 8.92 pp ##########
+  benchmarks: previous year's survey slope 0.92 (r 0.93, error 2.5) | regional rule slope 0.55 (r 0.69, error 4.5) | same for all: error 6.7
+
+Destination Developer                 Model  Reps Error (pp) Item r         Pattern r      Spread ratio    Share captured Share, activities Share, profile
+      Korea Anthropic             haiku-4-5     5       14.0   0.90 0.32 (0.11, 0.43) 0.46 (0.38, 0.79) 0.15 (0.06, 0.25)              0.16           0.14
+      Korea Anthropic              opus-4-5     5        9.9   0.92 0.58 (0.36, 0.69) 0.56 (0.45, 0.75) 0.32 (0.20, 0.43)              0.33           0.32
+      Korea Anthropic              opus-4-6     5        8.8   0.92 0.63 (0.40, 0.73) 0.63 (0.51, 0.83) 0.40 (0.25, 0.53)              0.35           0.42
+      Korea Anthropic            sonnet-4-6     5       13.2   0.88 0.59 (0.37, 0.70) 0.55 (0.47, 0.75) 0.33 (0.22, 0.42)              0.26           0.37
+      Korea Anthropic              opus-4-7     5        7.0   0.96 0.71 (0.53, 0.79) 0.65 (0.54, 0.82) 0.46 (0.34, 0.57)              0.47           0.45
+      Korea Anthropic              opus-4-8     5        7.4   0.97 0.72 (0.52, 0.81) 0.57 (0.48, 0.71) 0.41 (0.29, 0.51)              0.35           0.44
+      Korea Anthropic               fable-5     5        5.8   0.98 0.79 (0.62, 0.86) 0.79 (0.68, 0.91) 0.62 (0.46, 0.73)              0.60           0.63
+      Korea Anthropic              sonnet-5     5        9.2   0.92 0.66 (0.44, 0.76) 0.48 (0.41, 0.62) 0.32 (0.22, 0.40)              0.30           0.33
+      Korea Anthropic                opus-5     5        6.7   0.97 0.76 (0.59, 0.84) 0.79 (0.65, 0.93) 0.60 (0.43, 0.73)              0.50           0.66
+      Korea Anthropic             fable-5-1     5        6.5   0.97 0.77 (0.58, 0.84) 0.77 (0.66, 0.91) 0.59 (0.43, 0.71)              0.59           0.60
+      Korea Anthropic              opus-5-5     5        6.0   0.97 0.77 (0.61, 0.84) 0.87 (0.68, 1.05) 0.67 (0.46, 0.83)              0.57           0.72
+      Korea Anthropic            sonnet-5-5     5        8.1   0.93 0.73 (0.56, 0.81) 0.70 (0.60, 0.83) 0.51 (0.38, 0.61)              0.47           0.53
+      Korea Anthropic             haiku-5-5     5       11.5   0.88 0.52 (0.30, 0.65) 0.65 (0.50, 0.91) 0.34 (0.18, 0.50)              0.28           0.37
+      Korea Anthropic             fable-5-2     5        5.1   0.98 0.81 (0.65, 0.88) 0.84 (0.72, 0.97) 0.68 (0.51, 0.81)              0.60           0.73
+      Korea    OpenAI             gpt-6-sol     3        7.2   0.97 0.74 (0.55, 0.82) 0.73 (0.60, 0.91) 0.54 (0.38, 0.68)              0.48           0.57
+      Korea    OpenAI           gpt-6-astra     3        7.3   0.97 0.79 (0.61, 0.87) 0.94 (0.79, 1.11) 0.75 (0.54, 0.90)              0.71           0.76
+      Korea    OpenAI           gpt-6.2-sol     3        5.5   0.98 0.80 (0.63, 0.87) 0.84 (0.70, 1.01) 0.67 (0.50, 0.81)              0.61           0.70
+      Korea    OpenAI         gpt-6.2-astra     3        5.3   0.98 0.82 (0.67, 0.88) 0.93 (0.78, 1.09) 0.76 (0.59, 0.90)              0.72           0.78
+      Korea    Google gemini-3.1-flash-lite     3       11.5   0.92 0.57 (0.36, 0.68) 0.76 (0.62, 1.05) 0.43 (0.29, 0.57)              0.35           0.48
+      Korea    Google        gemma-4-31b-it     3       14.6   0.88 0.51 (0.27, 0.66) 0.90 (0.65, 1.25) 0.46 (0.22, 0.72)              0.44           0.47
+      Japan Anthropic            sonnet-4-6     5       11.4   0.91 0.62 (0.34, 0.74) 0.56 (0.49, 0.75) 0.35 (0.21, 0.45)              0.32           0.38
+      Japan Anthropic             haiku-4-5     5       12.2   0.92 0.41 (0.13, 0.53) 0.42 (0.36, 0.67) 0.17 (0.07, 0.25)              0.16           0.17
+      Japan Anthropic              sonnet-5     5       10.9   0.90 0.69 (0.46, 0.78) 0.58 (0.50, 0.73) 0.40 (0.28, 0.50)              0.35           0.44
+      Japan Anthropic              opus-4-8     5        9.8   0.93 0.72 (0.52, 0.81) 0.66 (0.58, 0.80) 0.47 (0.34, 0.58)              0.42           0.52
+      Japan Anthropic             fable-5-1     5        6.4   0.97 0.83 (0.68, 0.89) 0.84 (0.74, 0.96) 0.70 (0.53, 0.81)              0.66           0.75
+      Japan Anthropic              opus-4-7     5        9.0   0.93 0.75 (0.58, 0.83) 0.74 (0.66, 0.88) 0.55 (0.42, 0.66)              0.54           0.58
+      Japan Anthropic              opus-4-5     5        8.7   0.94 0.71 (0.51, 0.79) 0.60 (0.52, 0.75) 0.42 (0.31, 0.52)              0.44           0.41
+      Japan Anthropic              opus-4-6     5        9.1   0.95 0.74 (0.56, 0.83) 0.72 (0.63, 0.87) 0.54 (0.39, 0.65)              0.51           0.56
+      Japan Anthropic               fable-5     5        7.0   0.97 0.84 (0.69, 0.89) 0.84 (0.75, 0.94) 0.70 (0.54, 0.81)              0.67           0.73
+      Japan Anthropic             fable-5-2     5        4.9   0.99 0.89 (0.79, 0.93) 1.00 (0.92, 1.12) 0.89 (0.77, 0.99)              0.87           0.91
+      Japan Anthropic            sonnet-5-5     5        8.7   0.95 0.71 (0.52, 0.80) 0.72 (0.59, 0.90) 0.51 (0.36, 0.63)              0.45           0.56
+      Japan Anthropic             haiku-5-5     5       10.3   0.93 0.59 (0.33, 0.70) 0.69 (0.53, 0.92) 0.41 (0.22, 0.55)              0.33           0.46
+      Japan Anthropic                opus-5     5        9.0   0.95 0.76 (0.60, 0.85) 0.85 (0.69, 1.02) 0.64 (0.46, 0.77)              0.54           0.74
+      Japan Anthropic              opus-5-5     5        5.8   0.97 0.85 (0.72, 0.91) 0.92 (0.82, 1.03) 0.78 (0.62, 0.88)              0.79           0.80
+      Japan    OpenAI             gpt-6-sol     3        6.6   0.97 0.81 (0.63, 0.87) 0.75 (0.63, 0.89) 0.61 (0.43, 0.75)              0.56           0.65
+      Japan    OpenAI           gpt-6-astra     3        5.8   0.98 0.87 (0.75, 0.91) 0.99 (0.87, 1.13) 0.86 (0.70, 0.98)              0.89           0.84
+      Japan    OpenAI           gpt-6.2-sol     3        5.2   0.98 0.88 (0.77, 0.91) 0.88 (0.74, 1.03) 0.77 (0.61, 0.90)              0.73           0.82
+      Japan    OpenAI         gpt-6.2-astra     3        5.0   0.98 0.90 (0.81, 0.93) 1.02 (0.90, 1.16) 0.92 (0.78, 1.02)              0.90           0.93
+      Japan    Google gemini-3.1-flash-lite     3       10.0   0.92 0.68 (0.41, 0.78) 0.79 (0.69, 1.01) 0.54 (0.34, 0.68)              0.47           0.60
+      Japan    Google        gemma-4-31b-it     3       14.6   0.87 0.58 (0.29, 0.71) 0.83 (0.67, 1.11) 0.48 (0.24, 0.67)              0.47           0.49
+
+=== summary by destination and developer ===
+  Korea  Anthropic n=14  share captured 0.15 to 0.68 (best claude-fable-5-2)  | item r 0.88 to 0.98 | intervals below 1: 14 of 14
+  Korea  OpenAI    n= 4  share captured 0.54 to 0.76 (best gpt-6.2-astra)  | item r 0.97 to 0.98 | intervals below 1: 4 of 4
+  Korea  Google    n= 2  share captured 0.43 to 0.46 (best gemma-4-31b-it)  | item r 0.88 to 0.92 | intervals below 1: 2 of 2
+  Japan  Anthropic n=14  share captured 0.17 to 0.89 (best claude-fable-5-2)  | item r 0.90 to 0.99 | intervals below 1: 14 of 14
+  Japan  OpenAI    n= 4  share captured 0.61 to 0.92 (best gpt-6.2-astra)  | item r 0.97 to 0.98 | intervals below 1: 3 of 4
+  Japan  Google    n= 2  share captured 0.48 to 0.54 (best gemini-3.1-flash-lite)  | item r 0.87 to 0.92 | intervals below 1: 2 of 2
+
+  models measured on both destinations: 20 | rank agreement of share captured across destinations: Spearman 0.96 (p=0.0000)
+saved out/multi_results.json
